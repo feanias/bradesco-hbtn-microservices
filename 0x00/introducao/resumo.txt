@@ -1,0 +1,17 @@
+Microsserviços são uma abordagem arquitetural na qual uma aplicação é estruturada como um conjunto de serviços pequenos, independentes e focados em funcionalidades específicas. Cada microsserviço é desenvolvido, implantado e escalado de forma autônoma, promovendo maior flexibilidade e agilidade no desenvolvimento de software.
+
+Na arquitetura monolítica, toda a aplicação é construída como um único bloco coeso, onde os componentes são interdependentes e executados juntos. Já na arquitetura de microsserviços, a aplicação é dividida em múltiplos serviços menores que se comunicam entre si, permitindo maior modularidade e facilidade de manutenção.
+
+Entre os principais benefícios da arquitetura de microsserviços, destacam-se:
+
+Escalabilidade independente: cada serviço pode ser escalado conforme sua demanda específica.
+
+Facilidade de manutenção e atualização: alterações em um serviço não impactam diretamente os demais.
+
+Adoção de tecnologias diversas: cada serviço pode ser desenvolvido com a linguagem e ferramentas mais adequadas à sua função.
+
+A comunicação entre microsserviços pode ocorrer de duas formas principais:
+
+Síncrona, geralmente via HTTP/REST ou gRPC, onde há resposta imediata.
+
+Assíncrona, utilizando filas de mensagens ou brokers como Kafka ou RabbitMQ, promovendo maior desacoplamento e resiliência
